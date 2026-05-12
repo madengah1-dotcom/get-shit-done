@@ -1,0 +1,168 @@
+{
+  "project_title": "Dark Psychology Clown Theatre TikTok Pack",
+  "core_visual_dna": {
+    "summary": "A tragic abandoned-theatre clown under a single overhead spotlight. Gothic, masculine, silent, emotionally heavy. The clown is the dying old self witnessed by the future self. Vertical 9:16 IMAX cinematic. Mood: ego death, discipline, private grief.",
+    "subject_lock": "Adult male clown, slim, weathered. Cracked black-and-white face paint, smudged red mouth, vertical black eye streaks. Hollow sunken eyes. Wild dark-brown unkempt hair. Torn ruffled white neck collar. Frayed burgundy ringmaster coat with tarnished brass buttons and gold filigree. Dark trousers, scuffed leather boots. Rusted iron shepherd's hook in right hand as symbolic prop only, tip near floor. Head bowed, shoulders slack, no theatrical performance left.",
+    "environment_lock": "Abandoned 19th-century theatre interior. Decayed wooden stage with dust and leaves. Rotted burgundy velvet curtains in vertical tatters framing both sides. Broken red-upholstered audience seats in foreground flanking a center aisle. Peeling gilded molding. No audience, no life, no modern objects.",
+    "lighting_lock": "Single hard overhead spotlight (≈5500K) cutting a sharp circular pool around the clown. Strong volumetric beam visible through dust haze. Steep top-down key, near-zero fill. Frame edges collapse to near-black. High contrast, deep crushed shadows, protected highlights on face.",
+    "camera_lock": "Vertical 9:16. Locked-off dread or 3–8% slow dolly. Micro tilt only. Breathing-pace movement. 35mm anamorphic feel, subtle vertical flare on spotlight. No handheld, no whip, no shake.",
+    "color_grade_lock": "Crushed blacks, shadows tinted teal-green, sepia midtones, dirty gold highlights, faded oxblood burgundy accents. Saturation ≈ -25. Heavy 35mm grain, subtle halation on spotlight, soft vignette.",
+    "symbolism_lock": "Clown = old performer-self. Empty theatre = inner world after ego death. Spotlight = self-witnessing/judgment. Hook = weight of the past, dragged but never swung. Silence = the new discipline."
+  },
+  "text_contamination_rules": {
+    "rule_1": "Never instruct Kling 3.0 or VEO 3 to render readable typography. AI video models hallucinate letters, kerning, and spelling, which destroys cinematic credibility.",
+    "rule_2": "For Version 1, the hanging signboard is described as a weathered, aged, blank-or-illegible theatrical sign — a physical prop with no legible lettering. All quote copy is burned in during editing.",
+    "rule_3": "For Version 2, zero signage, zero text, zero letters, zero symbols anywhere in the generated footage. Upper-third negative space is preserved for editor-added typography only.",
+    "safe_workflow": "Generate clean cinematic footage in Kling/VEO → import to CapCut or Premiere → add all typography, quote lines, and CTAs as overlay text tracks with proper font, kerning, fades, and timing. This guarantees readable, on-brand text without AI distortion."
+  },
+  "version_1_sign_reference": {
+    "title": "The Sign That Watches You",
+    "theme": "Ego death through rejecting applause. The future self kills the performer.",
+    "caption": "Your old self wants applause. Your future self wants silence. 🎭 #darkpsychology #egodeath #discipline #masculinity #silence",
+    "voiceover_script_20_seconds": "Your old self needs them to clap. Needs the noise. Needs the proof. (pause) But your future self is already gone from that room. He doesn't perform. He doesn't explain. He doesn't ask. He just builds — in silence. The day the applause stopped mattering, the man started becoming.",
+    "editing_timeline": [
+      {
+        "timecode": "0.0s – 1.5s",
+        "visual": "Cold open. Spotlight ignites. Aged blank signboard hangs above. Clown frozen, head bowed.",
+        "camera": "Locked-off wide, dust falling",
+        "overlay_text_to_add_in_editor": "(none — let the visual hit)",
+        "audio": "Sub-bass impact on light strike, distant theatre creak",
+        "transition": "Hard cut from black"
+      },
+      {
+        "timecode": "1.5s – 5.0s",
+        "visual": "Slow push-in toward the hanging signboard. Dust drifts through beam.",
+        "camera": "4% dolly-in centered on sign",
+        "overlay_text_to_add_in_editor": "YOUR OLD SELF.",
+        "audio": "Low cello sustain, faint under-stage wind",
+        "transition": "Match cut on light"
+      },
+      {
+        "timecode": "5.0s – 9.0s",
+        "visual": "Camera tilts down from sign to clown's bowed head. Hook visible at his side.",
+        "camera": "Slow vertical tilt-down",
+        "overlay_text_to_add_in_editor": "WANTS APPLAUSE.",
+        "audio": "60bpm heartbeat, distant phantom clapping decaying into silence",
+        "transition": "15-frame cross dissolve"
+      },
+      {
+        "timecode": "9.0s – 14.0s",
+        "visual": "Static on clown. Dust continues. Spotlight flickers once at 11s.",
+        "camera": "Locked-off medium, imperceptible breath",
+        "overlay_text_to_add_in_editor": "YOUR FUTURE SELF.",
+        "audio": "Total silence except low room tone",
+        "transition": "Hold"
+      },
+      {
+        "timecode": "14.0s – 18.0s",
+        "visual": "Slow pull-back revealing empty theatre, broken seats, dark void.",
+        "camera": "8% dolly-out",
+        "overlay_text_to_add_in_editor": "WANTS SILENCE.",
+        "audio": "Drone swells then collapses to nothing",
+        "transition": "Fade to near-black"
+      },
+      {
+        "timecode": "18.0s – 20.0s",
+        "visual": "Near-black frame. Spotlight fades.",
+        "camera": "Hold",
+        "overlay_text_to_add_in_editor": "Choose silence.",
+        "audio": "Single low piano note, silence",
+        "transition": "End / loop"
+      }
+    ],
+    "kling_3_prompt_10_seconds": "10-second vertical 9:16 cinematic shot, loopable. Abandoned gothic theatre interior. A large weathered theatrical wooden signboard hangs from the rafters above the stage — the sign is aged, dusty, paint-peeled, and intentionally illegible with no readable letters, just abstract worn marks on tarnished brass-edged wood (text will be added in post). Below the sign, a lone slim adult male clown stands center-stage under a single hard overhead spotlight, head bowed, motionless. Cracked black-and-white face paint, hollow eyes, wild dark hair, torn ruffled white collar, frayed burgundy ringmaster coat with tarnished brass buttons and gold filigree, dark trousers, scuffed boots. He holds a rusted iron shepherd's hook at his right side, tip resting on the floor, as a symbolic prop. Camera performs a slow 4% dolly-in for the first 5 seconds, then at second 5 tilts down 8 degrees from the sign to the clown's bowed head, holding locked-off for the final 4 seconds. Dust particles drift continuously through the volumetric beam. Rotted burgundy velvet curtains hang in vertical tatters framing the stage. Broken red theatre seats in the foreground. Spotlight flickers once subtly at second 8. Subject motion limited to one shallow chest breath. Deep chiaroscuro, sepia-burgundy-black color grade, dirty gold highlights, crushed teal shadows, 35mm film grain, anamorphic lens, IMAX cinematic quality, tragic gothic atmosphere, total silent dread. Loop end frame matches start frame.",
+    "veo_3_prompt_8_seconds": "8-second vertical 9:16 IMAX-grade cinematic shot, loopable. Locked-off wide of an abandoned gothic theatre interior. A single hard overhead spotlight is already lit, revealing a large weathered theatrical signboard hanging from the rafters — the sign is aged, paint-peeled, and intentionally blank/illegible with no readable lettering (post-production will add text). Below the sign, a lone slim adult male clown stands center-stage, head bowed, motionless, cracked black-and-white face paint with smudged red mouth and dark vertical eye streaks, wild dark-brown hair, torn ruffled white collar, frayed burgundy ringmaster coat with tarnished brass buttons and gold filigree, dark trousers, scuffed leather boots, holding a rusted iron shepherd's hook at his right side as a symbolic prop. Dust particles suspended and drifting in the volumetric beam. Camera performs a slow 3% dolly-in across all 8 seconds. Rotted burgundy velvet curtains in vertical tatters frame the stage. Broken red-upholstered audience seats in the foreground. Subject barely moves — one shallow chest rise. Audio direction: deep sub-bass drone, distant phantom applause decaying into silence, faint theatre wood creak, no music drop. Deep chiaroscuro, sepia-burgundy-black color grade, dirty gold highlights, crushed teal shadows, 35mm film grain, anamorphic lens, tragic gothic theatrical silence. Loop end frame matches start frame.",
+    "capcut_premiere_notes": "Cut on breath, not on beat. Burn quote in 4 staggered overlay segments (YOUR OLD SELF / WANTS APPLAUSE / YOUR FUTURE SELF / WANTS SILENCE) using a condensed serif (Cinzel, Trajan), wide letter-spacing, color #C9B27A tarnished gold, 30% soft drop shadow, 12-frame fade in / 18-frame fade out. Pin overlays inside the bounds of the visible signboard for the first two lines, then over upper-third negative space for lines 3–4 after the tilt-down. VO mixed -8 LUFS under -16 LUFS drone. Add one 0.3% camera shake on the 11s spotlight flicker. Hold final 'Choose silence.' card until last frame before fade.",
+    "music_direction": "Hans Zimmer / Max Richter / Trent Reznor minimalist territory. Sub-bass drone in C minor, sustained cello, sparse piano. 55–60 BPM. No drops, no buildup. Decay-based mix. Silence is an instrument.",
+    "negative_prompt": "readable text, legible letters, words, typography, spelling, signage with words, watermark, logo, signature, garbled letters, text glitch, blood, gore, wound, injury, attack, chasing, lunging, slasher action, smiling clown, laughing, grinning, audience, crowd, applause visible, modern clothing, modern objects, phone, neon, bright saturated colors, low contrast, flat lighting, jump scare, cartoon, anime, extra limbs, deformed face, distorted hands, blurry, low resolution, oversaturated, HDR look, fish-eye, dutch angle, shaky cam, whip pan, fast motion"
+  },
+  "version_2_clean_negative_space": {
+    "title": "The Empty House",
+    "theme": "The old self dies on stage with no one watching — and that is the point.",
+    "caption": "He performed his whole life. Nobody came. That's when he finally became real. 🤍 #darkpsychology #lonelinessera #masculinity #silentdiscipline #egodeath",
+    "voiceover_script_20_seconds": "He waited his whole life for the applause. He painted the smile. He wore the coat. He stood in the light. (pause) Nobody came. And in that silence — for the first time — he heard himself. The man you become alone, in the dark, with no one watching… that's the only one that was ever real.",
+    "editing_timeline": [
+      {
+        "timecode": "0.0s – 1.5s",
+        "visual": "Pure black. Spotlight slams on. Clown revealed center-stage, head bowed.",
+        "camera": "Locked-off wide, static",
+        "overlay_text_to_add_in_editor": "(none — let the image hit)",
+        "audio": "Hard sub-bass hit on light strike, then dead silence",
+        "transition": "Hard cut from black"
+      },
+      {
+        "timecode": "1.5s – 5.0s",
+        "visual": "Clown unmoving. Dust drifts. Empty negative space dominates upper frame.",
+        "camera": "Imperceptible 2% push-in",
+        "overlay_text_to_add_in_editor": "He waited his whole life",
+        "audio": "Low drone enters, faint wind",
+        "transition": "Soft dissolve"
+      },
+      {
+        "timecode": "5.0s – 9.0s",
+        "visual": "Slow vertical pan up his body — boots, hook, coat, collar — landing on bowed head.",
+        "camera": "Slow tilt-up",
+        "overlay_text_to_add_in_editor": "for someone to clap.",
+        "audio": "Single distant clap echo decaying. 60bpm heartbeat enters.",
+        "transition": "Hold"
+      },
+      {
+        "timecode": "9.0s – 13.0s",
+        "visual": "Clown slowly lifts head. Hollow eyes meet the lens for the first time.",
+        "camera": "Static, subject motion only",
+        "overlay_text_to_add_in_editor": "Nobody came.",
+        "audio": "Drone drops out. 2 full seconds of true silence at 10–12s.",
+        "transition": "Hold the silence"
+      },
+      {
+        "timecode": "13.0s – 17.0s",
+        "visual": "Camera pulls back revealing the empty theatre. Seats. Aisle. Void.",
+        "camera": "Slow 10% dolly-out",
+        "overlay_text_to_add_in_editor": "That's when he finally heard himself.",
+        "audio": "Low cello sustain swells",
+        "transition": "Cross fade"
+      },
+      {
+        "timecode": "17.0s – 20.0s",
+        "visual": "Spotlight slowly dims. He lowers head. Frame collapses to near-black.",
+        "camera": "Hold",
+        "overlay_text_to_add_in_editor": "Become him in private.",
+        "audio": "Single low piano note, silence",
+        "transition": "Fade to black / loop"
+      }
+    ],
+    "kling_3_prompt_10_seconds": "10-second vertical 9:16 cinematic shot, loopable. Open on pitch black for 0.3 seconds, then a single hard overhead spotlight slams on revealing a lone slim adult male clown standing dead-center on the decayed wooden stage of an abandoned gothic theatre, head bowed, motionless. Cracked black-and-white face paint with smudged red mouth and dark vertical eye streaks, hollow sunken eyes, wild dark-brown hair, torn ruffled white collar, frayed burgundy ringmaster coat with tarnished brass buttons and gold filigree, dark trousers, scuffed leather boots. He holds a rusted iron shepherd's hook at his right side, tip resting on the floor, as a symbolic prop only. From seconds 1–6 the camera performs an imperceptible 3% push-in. At second 6 the clown slowly lifts his head and his hollow eyes meet the lens. From seconds 7–10 the camera slowly pulls back 8% revealing rotted burgundy velvet curtains in vertical tatters, broken red theatre seats in the foreground, and a vast empty dark void around him. Dust particles drift continuously through the volumetric beam. Spotlight is constant. The entire upper third of the frame is clean dark negative space — completely empty, no signage, no text, no letters, no symbols, no objects of any kind. Deep chiaroscuro, sepia-burgundy-black color grade, dirty gold highlights, crushed teal shadows, 35mm film grain, anamorphic cinematic lens, IMAX quality, tragic gothic silence. Loop end frame matches start frame.",
+    "veo_3_prompt_8_seconds": "8-second vertical 9:16 IMAX-grade cinematic shot, loopable. Open on pitch black for 0.2 seconds. A single hard overhead spotlight ignites with a deep sub-bass impact, revealing a lone slim adult male clown standing dead-center on the decayed wooden stage of an abandoned gothic theatre, head bowed, motionless. Cracked black-and-white face paint with smudged red mouth and vertical black eye streaks like dried tears, hollow sunken eyes, wild dark-brown unkempt hair, torn ruffled white neck collar, frayed burgundy ringmaster coat with tarnished brass buttons and gold filigree, dark trousers, scuffed leather boots. He holds a rusted iron shepherd's hook at his right side, tip resting on the floorboards, as a symbolic prop only. Rotted burgundy velvet curtains hang in vertical tatters framing the stage. Broken red-upholstered audience seats sit in the foreground flanking a center aisle. Dust particles suspended and drifting in the volumetric beam. The entire upper third of the frame is clean dark negative space — completely empty, no signage, no text, no letters, no symbols. Camera performs a slow 3% push-in across the first 5 seconds, then at second 5 the clown slowly lifts his head and his hollow eyes meet the lens, camera holding locked-off for the remaining 3 seconds. Audio direction: deep sub-bass impact on light strike, low sustained drone, 2 seconds of dead silence after head lift, faint theatre wood creak. Deep chiaroscuro, sepia-burgundy-black color grade, dirty gold highlights, crushed teal shadows, 35mm film grain, anamorphic lens, tragic gothic silence, IMAX cinematic. Loop end frame matches start frame.",
+    "capcut_premiere_notes": "Protect the 2-second silence at 10–12s — no music, no SFX, only dead room tone. Text overlays appear typewriter-style at 30ms per character, lowercase serif (Cormorant Garamond or EB Garamond Italic), color #E6DDC4, 40% drop shadow, 18-frame fade in / 24-frame fade out. All overlays pin to upper-third negative space above the clown's head. Hold final 'Become him in private.' overlay until the very last frame before the fade. Audio mix: VO -10 LUFS, music -16 LUFS, ambience -22 LUFS. No music bleeding across the silence break.",
+    "music_direction": "Ólafur Arnalds / Nils Frahm / minimalist neoclassical. Single sustained cello in D minor, occasional sub-bass pulse, sparse felt piano notes. 50 BPM. Score must feel like grief, not horror. Negative space and silence are part of the composition.",
+    "negative_prompt": "text, letters, words, typography, signage, signboard, posters, banners, symbols, watermark, logo, signature, garbled text, hallucinated text, blood, gore, wound, injury, attack, chasing, lunging, slasher action, smiling clown, laughing, grinning, audience, crowd, applause visible, modern clothing, modern objects, phone, neon, bright saturated colors, low contrast, flat lighting, jump scare, cartoon, anime, extra limbs, deformed face, distorted hands, blurry, low resolution, oversaturated, HDR look, fish-eye, dutch angle, shaky cam, whip pan, fast motion, double exposure ghost"
+  },
+  "final_editor_overlay_pack": {
+    "font_style": "V1: Condensed serif (Cinzel / Trajan Pro), uppercase, wide letter-spacing. V2: Soft serif italic (Cormorant Garamond / EB Garamond Italic), lowercase, normal spacing.",
+    "text_color": "V1: #C9B27A tarnished gold. V2: #E6DDC4 aged ivory.",
+    "shadow": "V1: soft drop shadow 30%, 4px offset, 8px blur. V2: soft drop shadow 40%, 3px offset, 10px blur.",
+    "placement": "V1: lines 1–2 inside signboard bounds, lines 3–4 in upper-third after tilt-down. V2: all overlays pinned to upper-third negative space above the clown's head, centered horizontally.",
+    "version_1_overlay_lines": [
+      "YOUR OLD SELF.",
+      "WANTS APPLAUSE.",
+      "YOUR FUTURE SELF.",
+      "WANTS SILENCE.",
+      "Choose silence."
+    ],
+    "version_2_overlay_lines": [
+      "He waited his whole life",
+      "for someone to clap.",
+      "Nobody came.",
+      "That's when he finally heard himself.",
+      "Become him in private."
+    ]
+  },
+  "final_export_settings": {
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "duration": "20 seconds per version",
+    "frame_rate": "24fps cinematic (export 30fps for TikTok compatibility, conformed from 24fps master)",
+    "audio_mix": "VO -8 to -10 LUFS, music bed -16 LUFS, ambience -22 LUFS, integrated loudness -14 LUFS, true peak -1 dBTP",
+    "posting_note": "Post between 7–10pm local time. First 1.5 seconds must contain the visual hook (spotlight ignition + clown reveal). Caption goes in first comment if exceeding TikTok front-card limit. Pin a comment with the quote line to drive saves and shares. Reuse the same audio across both versions to seed a sound trend."
+  }
+}
